@@ -1,0 +1,28 @@
+## This README file will be less Abstract because i want everyone to understand step by step how i made this project how i perceived it from the start to end. What i did why i did and when i did. I will also push it on my github for this specific purpose But there will be less mistakes there as it will be here in this file maybe.
+
+
+
+
+# Cafe management 
+## A Cafe management system that will be a Menu-Driven program. For now it wil not have that much of a security or authentications it will serve our purpose of showing Data Structures implementation in a project or a system.
+
+
+# Key Feature
+- Pre-Order on Dine-in
+- Admin controls  Menu , Tables and sales
+- Staff controls orders , processing and billings
+- Customer can place order
+
+
+## The Data Structres we are using and that we will implement by ourselves rather than using a prebuilt python library are the following 
+
+- Dynamic Array	Store and manage menu items
+- Singly Linked List	Maintain all customer orders
+- Circular Queue	Process orders in FIFO order
+- Min-Heap	Schedule pre-orders by preparation start time
+- Linear Search	Find menu items and orders
+- Binary Search	Search sorted menu data
+- Bubble Sort	Sort menu by price
+- Insertion Sort	Another manually implemented sorting method
+
+
