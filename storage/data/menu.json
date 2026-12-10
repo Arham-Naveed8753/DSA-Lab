@@ -1,0 +1,39 @@
+{
+    "items": [
+        {
+            "id": 101,
+            "name": "Chicken Burger",
+            "category": "Fast Food",
+            "price": 550,
+            "available": true
+        },
+        {
+            "id": 102,
+            "name": "Zinger Burger",
+            "category": "Fast Food",
+            "price": 650,
+            "available": true
+        },
+        {
+            "id": 103,
+            "name": "French Fries",
+            "category": "Snacks",
+            "price": 250,
+            "available": true
+        },
+        {
+            "id": 104,
+            "name": "Cold Coffee",
+            "category": "Drinks",
+            "price": 300,
+            "available": true
+        },
+        {
+            "id": 105,
+            "name": "Pizza",
+            "category": "Fast Food",
+            "price": 900,
+            "available": true
+        }
+    ]
+}

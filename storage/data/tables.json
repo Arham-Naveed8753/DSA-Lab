@@ -1,0 +1,24 @@
+{
+    "tables": [
+        {
+            "table_number": 1,
+            "capacity": 2,
+            "status": "available"
+        },
+        {
+            "table_number": 2,
+            "capacity": 4,
+            "status": "available"
+        },
+        {
+            "table_number": 3,
+            "capacity": 4,
+            "status": "available"
+        },
+        {
+            "table_number": 4,
+            "capacity": 6,
+            "status": "available"
+        }
+    ]
+}
