@@ -28,4 +28,6 @@
 
 ## Commits 
 
-- 1. Initialized the Folder Structure The main file will be in the root and In models folder there wil be 
+- 1. Initialized the Folder Structure The main file will be in the root and In models folder there wil be the logic and functionality of how we are going to do or take the data adn then what actions will be performed on the data before saving it or retreiving it 
+
+- 2. We added the Array data Structure for Menu and added functions into our main file like  load menu save menu display menu add_menu_item search_menu_item  delete_menu_item and now we can add items to our menu delete and search. Also we are using our JSONstorage Class as an storage object file in many fuctions as previously mentioned we did centralized it in one file as a class. And we are using in all of these function the menuArray Datastructure to handle the menu Data.

@@ -1,10 +1,10 @@
 class menuItems:
     # constructor creates a menu item
-    def __init__(self , item_id , name , price , category , available = True  ):
+    def __init__(self , item_id , name ,  category,  price , available = True  ):
         self.id = item_id 
-        self.price = price
         self.name = name
         self.category = category 
+        self.price = price
         self.available = available
 
     # Converting object into dictionary because Json cannot directly store custom python objects

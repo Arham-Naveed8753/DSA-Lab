@@ -3,36 +3,43 @@
         {
             "id": 101,
             "name": "Chicken Burger",
-            "category": "Fast Food",
             "price": 550,
+            "category": "Fast Food",
             "available": true
         },
         {
             "id": 102,
             "name": "Zinger Burger",
-            "category": "Fast Food",
             "price": 650,
+            "category": "Fast Food",
             "available": true
         },
         {
             "id": 103,
             "name": "French Fries",
-            "category": "Snacks",
             "price": 250,
+            "category": "Snacks",
             "available": true
         },
         {
             "id": 104,
             "name": "Cold Coffee",
-            "category": "Drinks",
             "price": 300,
+            "category": "Drinks",
             "available": true
         },
         {
             "id": 105,
             "name": "Pizza",
-            "category": "Fast Food",
             "price": 900,
+            "category": "Fast Food",
+            "available": true
+        },
+        {
+            "id": 106,
+            "name": "SandWich",
+            "price": 250.0,
+            "category": "Fast Food",
             "available": true
         }
     ]

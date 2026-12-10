@@ -1,9 +1,40 @@
 from storage.json_storage import JSONStorage 
 from models.menu_item import menuItems
-
+from data_structures.menu_array import MenuArray
 
 
 storage = JSONStorage()
+
+menu = MenuArray()
+
+
+def load_menu():
+
+    menu_data = storage.load_data("menu")
+
+    for item_data in menu_data["items"]:
+
+        item = menuItems.from_dict(item_data)
+
+        menu.append(item)
+
+
+def save_menu():
+
+    items = []
+
+    for i in range(menu.size):
+
+        item = menu.get(i)
+
+        items.append(item.to_dict())
+
+    storage.save_data("menu", {
+        "items": items
+    })
+
+
+load_menu()
 
 
 def display_menu():
@@ -26,20 +57,131 @@ def display_menu():
     print("=" * 45)
 
 
+
+
+
+def add_menu_item():
+
+    print("\n========== ADD MENU ITEM ==========")
+
+    name = input("Enter item name: ")
+    category = input("Enter category: ")
+
+    try:
+
+        price = float(input("Enter price: "))
+
+        if price <= 0:
+            print("Price must be greater than zero.")
+            return
+
+    except ValueError:
+
+        print("Invalid price!")
+        return
+
+    item_id = 101
+
+    for i in range(menu.size):
+
+        if menu.get(i).id >= item_id:
+
+            item_id = menu.get(i).id + 1
+
+    item = menuItems(
+        item_id,
+        name,
+        category,
+        price
+    )
+
+    menu.append(item)
+
+    save_menu()
+
+    print("\nMenu item added successfully!")
+
+
+def search_menu_item():
+
+    name = input("\nEnter item name to search: ").lower()
+
+    found = False
+
+    for i in range(menu.size):
+
+        item = menu.get(i)
+
+        if item.name.lower() == name:
+
+            item.display()
+
+            found = True
+
+    if not found:
+
+        print("Item not found.")
+
+
+def delete_menu_item():
+
+    try:
+
+        item_id = int(input("\nEnter item ID to delete: "))
+
+    except ValueError:
+
+        print("Invalid ID!")
+        return
+
+    for i in range(menu.size):
+
+        item = menu.get(i)
+
+        if item.id == item_id:
+
+            menu.delete(i)
+
+            save_menu()
+
+            print("Item deleted successfully!")
+
+            return
+
+    print("Item not found.")
+
+
+
+
 def admin_dashboard():
-    
 
     while True:
 
         print("\n========== ADMIN DASHBOARD ==========")
+
         print("1. View Menu")
+        print("2. Add Menu Item")
+        print("3. Search Menu Item")
+        print("4. Delete Menu Item")
         print("0. Back")
 
-        choice = input("Enter choice: ")
+        choice = input("\nEnter choice: ")
 
         if choice == "1":
 
             display_menu()
+
+        elif choice == "2":
+
+            add_menu_item()
+
+        elif choice == "3":
+
+            search_menu_item()
+
+        elif choice == "4":
+
+            delete_menu_item()
 
         elif choice == "0":
 
